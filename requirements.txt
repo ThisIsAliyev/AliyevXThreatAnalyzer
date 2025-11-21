@@ -1,0 +1,5 @@
+requests
+groq
+ttkbootstrap
+matplotlib
+pycountry_convert

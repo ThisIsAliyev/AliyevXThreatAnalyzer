@@ -1,0 +1,122 @@
+============================================================
+### Analysis for IP: 14.103.172.199 ###
+============================================================
+
+--- Raw Logs ---
+  - 2025-08-29T12:31:40+00:00 | GET /sitemap.xml | Status: 200 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  - 2025-08-29T12:31:40+00:00 | GET /sitemap.xml | Status: 200 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  - 2025-08-29T12:31:40+00:00 | GET /sitemap.xml | Status: 200 | UA: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  - 2025-08-29T12:31:40+00:00 | GET / | Status: 200 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  - 2025-08-29T12:31:40+00:00 | GET / | Status: 200 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  - 2025-08-29T12:31:40+00:00 | GET /sitemap.xml | Status: 200 | UA: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  - 2025-08-29T12:31:40+00:00 | GET / | Status: 200 | UA: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  - 2025-08-29T12:31:40+00:00 | GET / | Status: 200 | UA: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  - 2025-08-29T12:31:40+00:00 | GET /sitemap.xml | Status: 200 | UA: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  - 2025-08-29T12:31:40+00:00 | GET /robots.txt | Status: 200 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  ... and 402 more logs.
+
+--- CTI Results ---
+  - AbuseIPDB:
+    - Abuse Confidence Score: 100
+    - Total Reports: 1356
+    - Country: CN
+  - VirusTotal:
+    - Analysis Stats: 8 vendors flagged as malicious.
+
+--- Statistical Findings ---
+  - Total Requests: 412
+  - 4xx Client Errors: 8
+  - 5xx Server Errors: 0
+  - Unique HTTP Methods: 3
+  - Suspicious User-Agents: None
+
+--- Groq AI Analyst Note ---
+  - **Analyst Note**: IP address 14.103.172.199 has high confidence of malicious activity based on AbuseIPDB and VirusTotal results.
+  - **Key suspicious behaviors**:
+    - High confidence score from AbuseIPDB
+    - Multiple reports from AbuseIPDB
+    - 8 vendors flagged as malicious by VirusTotal
+  - **Possible attack scenarios**:
+    - Brute force attack
+    - Malware distribution
+    - Scanning for vulnerabilities
+  - **Recommended SOC actions**:
+    - Block IP address 14.103.172.199
+    - Implement WAF rules to detect similar traffic
+    - Conduct further investigation on the source of the malicious traffic
+
+============================================================
+### Analysis for IP: 18.237.3.202 ###
+============================================================
+
+--- Raw Logs ---
+  - 2025-08-30T06:53:45+00:00 | GET /assets/public/images/products/fan_facemask.jpg | Status: 304 | UA: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+  - 2025-08-30T06:53:45+00:00 | GET /assets/public/images/products/melon_bike.jpeg | Status: 304 | UA: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+  - 2025-08-30T06:53:45+00:00 | GET /assets/public/images/products/lemon_juice.jpg | Status: 304 | UA: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+  - 2025-08-30T06:53:45+00:00 | GET /assets/public/images/products/permafrost.jpg | Status: 304 | UA: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+  - 2025-08-30T06:53:45+00:00 | GET /assets/public/images/products/green_smoothie.jpg | Status: 304 | UA: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+  - 2025-08-30T06:53:45+00:00 | GET /assets/public/images/products/fruit_press.jpg | Status: 304 | UA: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+  - 2025-08-30T06:53:45+00:00 | GET /assets/public/images/products/eggfruit_juice.jpg | Status: 304 | UA: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+  - 2025-08-30T06:53:45+00:00 | GET /assets/public/images/products/carrot_juice.jpeg | Status: 304 | UA: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+  - 2025-08-30T06:53:45+00:00 | GET /assets/public/images/products/artwork2.jpg | Status: 304 | UA: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+  - 2025-08-30T06:53:45+00:00 | GET /socket.io/?EIO=4&transport=polling&t=PZvmEN_&sid=dCq-gfyMWN1lgOZ1AAAC | Status: 200 | UA: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+  ... and 6356 more logs.
+
+--- CTI Results ---
+  - AbuseIPDB:
+    - Abuse Confidence Score: 94
+    - Total Reports: 38
+    - Country: US
+  - VirusTotal:
+    - Analysis Stats: 7 vendors flagged as malicious.
+
+--- Statistical Findings ---
+  - Total Requests: 6366
+  - 4xx Client Errors: 19
+  - 5xx Server Errors: 20
+  - Unique HTTP Methods: 17
+  - Suspicious User-Agents: nikto, dirbuster, nmap
+
+--- Groq AI Analyst Note ---
+  - **Analyst Note**: Potential malicious activity detected from IP address 18.237.3.202, recommend blocking IP and further investigation.
+  - **Key suspicious behaviors**:
+    - High confidence score from AbuseIPDB (94%)
+    - Multiple reports from AbuseIPDB (38)
+    - Multiple vendors flagged as malicious on VirusTotal (7)
+    - Suspicious user-agents (nikto, dirbuster, nmap)
+    - Multiple GET requests to image assets in a short time frame
+  - **Possible attack scenarios**:
+    - Web scraping or enumeration
+    - Malicious bot activity
+    - Information gathering for a potential attack
+  - **Recommended SOC actions**:
+    - Block IP address 18.237.3.202
+    - Monitor for similar activity from other IP addresses
+    - Review web server logs for additional information
+
+############################################################
+### Global Summary ###
+############################################################
+
+- Total Requests Logged: 6778
+- Number of Unique IPs: 2
+- 404 (Not Found) to 200 (OK) Ratio: 0.00%
+- 5xx (Server Error) to 200 (OK) Ratio: 0.31%
+
+--- Top 5 IPs by Request Volume ---
+  - 18.237.3.202: 6366 requests
+  - 14.103.172.199: 412 requests
+
+--- Groq AI Global Analysis ---
+  - **Overall anomalies**:
+    - Error ratio of 5xx/200 is higher than expected (0.31%)
+    - Suspicious User-Agents observed (nikto, dirbuster, nmap)
+  - **Which IPs should be prioritized**:
+    - 18.237.3.202
+    - 14.103.172.199
+  - **Possible coordinated attack patterns**:
+    - Potential brute force or scanning activity from 18.237.3.202
+  - **SOC recommendations**:
+    - Monitor 18.237.3.202 for further suspicious activity
+    - Block suspicious User-Agents (nikto, dirbuster, nmap)
+
